@@ -1,0 +1,26 @@
+Replace every [placeholder] with real information before using the chatbot.
+The chatbot answers only from this file. Do not add personal data.
+
+1. About
+Name: Gen A
+What we do: [short description]
+Website: [website]
+
+2. Services
+[service name]: [what it includes and who it is for]
+[service name]: [what it includes and who it is for]
+
+3. Prices
+[service name]: [price in Rupiah]
+
+4. How to start
+[steps a new customer follows]
+
+5. Contact
+WhatsApp: [number]
+Email: [address]
+Opening hours: [hours]
+
+6. Common questions
+Question: [question]
+Answer: [answer]
