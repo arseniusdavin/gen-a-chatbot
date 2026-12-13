@@ -1,5 +1,5 @@
 {
-  "name": "Gen A Chatbot",
+  "name": "Gen A Academy Chatbot",
   "description": "An AI-powered marketing and customer service assistant that answers questions based on a provided knowledge base. Users can interact via text or voice, and the AI responds with both text and audio.",
   "requestFramePermissions": [
     "microphone"

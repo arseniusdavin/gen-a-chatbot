@@ -1,26 +1,168 @@
-Replace every [placeholder] with real information before using the chatbot.
-The chatbot answers only from this file. Do not add personal data.
+NOTICE: This is sample data for a chatbot demo. Gen A Academy is presented here as an example school. The prices, schedules, people, achievements and contact details are made up and are not a real offer.
 
-1. About
-Name: Gen A
-What we do: [short description]
-Website: [website]
+1. General School Information
 
-2. Services
-[service name]: [what it includes and who it is for]
-[service name]: [what it includes and who it is for]
+School Name: Gen A Academy
+Type: School, from Early Years to Grade 12 (ages 3 to 18)
+Slogan: Learn, Create, Lead
+Vision: A generation that is curious, kind and ready for the future.
+Mission: To help every student build strong character, useful knowledge, creativity and leadership.
+Languages used in class: English, Bahasa Indonesia and Mandarin
 
-3. Prices
-[service name]: [price in Rupiah]
+2. Common Myths vs. Facts in Choosing a School
 
-4. How to start
-[steps a new customer follows]
+Myth 1: "The most important thing is complete and modern facilities."
+Fact: Facilities help, but good teachers and a clear way of learning matter more.
 
-5. Contact
-WhatsApp: [number]
-Email: [address]
-Opening hours: [hours]
+Myth 2: "The more students in a class, the better the school."
+Fact: Large classes leave less time for each student. Gen A Academy keeps classes to a maximum of 24 students.
 
-6. Common questions
-Question: [question]
-Answer: [answer]
+Myth 3: "Extracurricular activities matter more than academics."
+Fact: Students need a balance of both.
+
+Myth 4: "Choose the school with the highest exam results."
+Fact: Exam scores matter, but they do not show everything a child can do, such as critical thinking, creativity and adapting to change.
+
+Myth 5: "My child will succeed as long as the school is famous."
+Fact: The best school is one whose values, approach and environment suit the child and the family.
+
+3. Why Choose Gen A Academy?
+
+Character Development: Kindness, respect, integrity, empathy and perseverance are taught through activities, character classes and mentoring.
+International-Style Curriculum: Lessons build independence, critical thinking and clear communication.
+English and Mandarin Environment: Students use both languages in lessons and daily school activities.
+Technology and AI: Students learn coding, robotics and how to use AI safely and responsibly.
+Self-Development: Clubs, mentoring and counselling support each student's growth.
+
+4. Learning Approach
+
+Learner qualities: Confident, responsible, reflective, innovative and engaged.
+Key approaches: Active learning, independent learning, project-based learning and critical thinking.
+Skills: Analysis, research, collaboration, reflection, communication and evaluation.
+
+5. Program Details by School Level
+
+A. Early Years (EY)
+Age groups: EY1 (age 3-4), EY2 (age 4-5), EY3 (age 5-6)
+Subjects: Religion, Bahasa Indonesia, Mandarin, Expressive Art and Design, Understanding the World, Communication and Language, Personal, Social and Emotional Development, Physical Development, Literacy, Mathematics
+Schedule: Pre-EY 08.00 - 11.10 (3 days a week). EY1 08.00 - 11.15. EY2 and EY3 08.00 - 11.45.
+Uniform: Monday and Thursday Identity, Tuesday Batik, Wednesday Sport
+
+B. Primary
+Levels: Lower Primary (Grades 1-3), Upper Primary (Grades 4-6)
+Subjects (Grades 1-3): Physical Education, Character Building, Mandarin, Art, Religion, Civics (PPKN), Bahasa Indonesia, Global Perspectives, Science, English, Mathematics
+Subjects (Grades 4-6): Physical Education, Character Building, Mandarin, Art, Religion, Civics (PPKN), Bahasa Indonesia, Global Perspectives, Science, Computer Science, English, Mathematics
+Schedule: Grades 1-3 07.30 - 12.15 (7 periods). Grades 4-6 07.30 - 12.45 (8 periods).
+Uniform: Monday and Thursday Identity, Tuesday Batik, Wednesday National, Friday Sport
+
+C. Lower Secondary (Grades 7-8)
+Subjects: Physical Education, Character Building, Mandarin, Art and Design, Religion, Civics (PPKN), Bahasa Indonesia, Global Perspectives, ICT, Combined Science, English, Mathematics
+Schedule: 07.30 - 14.45 (8 periods, 45 minutes each)
+Uniform: Monday and Thursday Identity, Tuesday Batik, Wednesday National, Friday Sport
+
+D. Upper Secondary (Grades 9-12)
+Core subjects: Religion, Civics, Bahasa Indonesia, Mathematics, English, Physical Education, Character Building
+Electives (Grades 9-10): Art and Design, Physics, Biology, Chemistry, Business Studies, Computer Science, History, Chinese Language
+Electives (Grades 11-12): Art and Design, Physics, Biology, Chemistry, Accounting, Economics, Psychology, English Literature, Chinese Language, Computer Science
+Schedule: 07.30 - 14.45 (8 periods, 45 minutes each)
+Uniform: Monday and Thursday Identity, Tuesday Batik, Wednesday National, Friday Sport
+
+6. After Graduation
+
+Option 1: Finish Grade 12, then enter university Year 1.
+Option 2: Finish Grade 10, take a foundation programme, then enter university Year 1.
+Option 3: Finish Grade 10, take a college diploma, then enter university Year 2.
+The school counsellor helps students choose a path and prepare applications.
+
+7. Student Achievements (fictional examples)
+
+Student A: Accepted to a Computer Science degree with a 100% scholarship.
+Student B: Accepted to a Digital Business degree with a 75% scholarship.
+Student C: Won first place in a city robotics competition.
+Student D: Started a student community for mental health awareness.
+
+8. Facilities, Clubs and Activities
+
+Facilities: Robotics Lab, AI Classroom, Computer Lab, Library, Biology Lab, Chemistry Lab, Art Room, Music Studio, Soccer Field, Basketball Court, Cafe
+Clubs: Basketball, Soccer, Badminton, Chess, Culinary, Theater, Robotics, Esports, Craft, Drawing, Dance, Guitar, Choir, Music
+Yearly activities:
+January: Back to School
+February: Chinese New Year Celebration
+March: Study Visit
+April: Easter Celebration
+May: Education Day
+June: Graduation, Class Meeting
+July: Student Orientation
+August: Independence Day Celebration
+September: Sports Day
+October: Study Visit
+November: Teachers Day
+December: Christmas Celebration, Class Meeting
+
+9. Fees for Year 2026/2027 (sample prices)
+
+
+A. Early Years Fees (Year 2026/2027)
+Fee Type,Standard Price,Frequency,Special Offer Price
+Enrollment Fee,Rp. 11.000.000,Once,Rp. 6.000.000
+School Fee,Rp. 2.000.000,Monthly,Rp. 2.000.000
+Development Fee,Rp. 2.600.000,Annually,Rp. 2.600.000
+Re-registration,Rp. 2.000.000,Annually,Rp. 2.000.000
+Uniform Fee,Rp. 1.650.000,Once,Rp. 1.650.000
+Uniform Details (Early Years):
+Identity: Rp. 1.250.000
+Batik: Rp. 1.200.000
+Sports: Rp. 1.170.000
+
+B. Primary Fees (Year 2026/2027)
+Fee Type,Standard Price,Frequency,Special Offer Price
+Enrollment Fee,Rp. 12.000.000,Once,Rp. 6.500.000
+School Fee,Rp. 2.200.000,Monthly,Rp. 2.200.000
+Development Fee,Rp. 3.000.000,Annually,Rp. 3.000.000
+Re-registration,Rp. 2.200.000,Annually,Rp. 2.200.000
+Uniform Fee,Rp. 2.040.000,Once,Rp. 2.040.000
+Uniform Details (Primary):
+Students Organization: Rp. 1.270.000
+Identity: Rp. 1.350.000
+Batik: Rp. 1.250.000
+Sports: Rp. 1.170.000
+
+C. Lower Secondary Fees (Year 2026/2027)
+Fee Type,Standard Price,Frequency,Special Offer Price
+Enrollment Fee,Rp. 13.000.000,Once,Rp. 7.000.000
+School Fee,Rp. 2.500.000,Monthly,Rp. 2.500.000
+Development Fee,Rp. 3.500.000,Annually,Rp. 3.500.000
+Re-registration,Rp. 2.500.000,Annually,Rp. 2.500.000
+Uniform Fee,Rp. 2.225.000,Once,Rp. 2.225.000
+Uniform Details (Lower Secondary):
+Students Organization: Rp. 1.300.000
+Identity: Rp. 1.400.000
+Batik: Rp. 1.275.000
+Sports: Rp. 1.250.000
+
+D. Upper Secondary Fees (Year 2026/2027)
+Fee Type,Standard Price,Frequency,Special Offer Price
+Enrollment Fee,Rp. 16.000.000,Once,Rp. 8.500.000
+School Fee,Rp. 3.500.000,Monthly,Rp. 3.500.000
+Development Fee,Rp. 3.850.000,Annually,Rp. 3.850.000
+Re-registration,Rp. 3.500.000,Annually,Rp. 3.500.000
+Uniform Fee,Rp. 2.325.000,Once,Rp. 2.325.000
+Uniform Details (Upper Secondary):
+Students Organization: Rp. 1.350.000
+Identity: Rp. 1.450.000
+Batik: Rp. 1.275.000
+Sports: Rp. 1.250.000
+
+10. How to Enrol
+
+Step 1: Contact the admissions team or fill in the enquiry form.
+Step 2: Visit the school and join a trial class.
+Step 3: The student takes a short placement interview.
+Step 4: Submit the documents: birth certificate, family card and latest school report.
+Step 5: Pay the enrollment fee to confirm the place.
+
+11. Contact (sample details)
+
+Email: admissions@example.com
+Website: www.example.com
+Office hours: Monday to Friday, 07.30 - 15.30

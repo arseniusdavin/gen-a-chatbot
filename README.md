@@ -1,6 +1,8 @@
-# Gen A Chatbot
+# Gen A Academy Chatbot
 
-A chatbot for marketing and customer service. It answers questions in Indonesian, using only the information in one text file. Visitors can type or speak, and the bot replies with text and voice.
+> **Sample data.** Gen A Academy is shown as an example school. The prices, schedules, student achievements and contact details are made up for this demo.
+
+A chatbot for marketing and customer service at a school. It answers questions in Indonesian, using only the information in one text file. Visitors can type or speak, and the bot replies with text and voice.
 
 Built with React, TypeScript, Vite and the Gemini API.
 
@@ -10,9 +12,10 @@ You need [Node.js](https://nodejs.org) and a [Gemini API key](https://aistudio.g
 
 1. Install the packages: `npm install`
 2. Copy `.env.example` to `.env.local` and add your API key.
-3. Fill in `public/data/knowledgeBase.txt`. It is an empty template, so the bot cannot answer real questions until you do.
-4. Start the app: `npm run dev`
-5. Open http://localhost:3000
+3. Start the app: `npm run dev`
+4. Open http://localhost:3000
+
+To use it for a real school, replace `public/data/knowledgeBase.txt` with real information and remove the sample-data notices in `App.tsx` and `services/geminiService.ts`.
 
 ## Change the content
 
